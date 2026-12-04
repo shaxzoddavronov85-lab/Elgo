@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body {
+  color: #EAF0FF; min-height: 100dvh;
+  background: radial-gradient(800px 500px at 100% -10%, rgba(23,102,255,.45), transparent 60%), radial-gradient(600px 500px at -20% 60%, rgba(23,102,255,.2), transparent 60%), #030816;
+}
+@layer components {
+  .glass { @apply border border-blue-500/30 bg-white/5 backdrop-blur-xl; }
+  .card { @apply glass rounded-2xl p-4; }
+  .btn { @apply rounded-2xl bg-gradient-to-br from-blue-600 to-sky-400 px-5 py-3 font-bold text-white disabled:opacity-50; }
+  .chip { @apply rounded-xl border border-blue-500/30 px-4 py-2 text-sm font-bold text-slate-400; }
+  .chip-on { @apply border-transparent bg-gradient-to-br from-blue-600 to-sky-400 text-white; }
+  .inp { @apply w-full rounded-2xl border border-blue-500/30 bg-white/5 px-4 py-3 text-white outline-none placeholder:text-slate-500 focus:border-cyan-400; }
+  .lnk { @apply text-sm font-semibold text-blue-400; }
+  .err { @apply rounded-xl bg-red-500/15 px-4 py-3 text-sm font-semibold text-red-300; }
+  .ok { @apply rounded-xl bg-emerald-500/15 px-4 py-3 text-sm font-semibold text-emerald-300; }
+}
